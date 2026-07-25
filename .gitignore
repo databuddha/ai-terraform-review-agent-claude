@@ -11,6 +11,7 @@ terraform/lambda.zip
 
 # CI/scan artifacts
 terrascan_report.json
+test_payload.json
 response.json
 
 # OS/editor
