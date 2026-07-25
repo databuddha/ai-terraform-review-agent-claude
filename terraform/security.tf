@@ -1,3 +1,4 @@
+# Reviewed by Sid - testing the Claude PR review pipeline
 resource "aws_security_group" "mario_ecs_sg" {
   name        = "allow-http-for-ecs"
   description = "Allow HTTP inbound traffic and all outbound traffic"
