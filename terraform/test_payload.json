@@ -1,0 +1,22 @@
+{
+    "results":  {
+                    "violations":  [
+                                       {
+                                           "line":  1,
+                                           "resource_name":  "app_alb",
+                                           "file":  "alb.tf",
+                                           "rule_name":  "Test rule",
+                                           "rule_id":  "AC_AWS_0001",
+                                           "description":  "test violation",
+                                           "severity":  "MEDIUM",
+                                           "resource_type":  "aws_lb"
+                                       }
+                                   ],
+                    "scan_summary":  {
+                                         "violated_policies":  1,
+                                         "medium":  1,
+                                         "low":  0,
+                                         "high":  0
+                                     }
+                }
+}
