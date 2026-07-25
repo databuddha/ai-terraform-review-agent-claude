@@ -1,0 +1,18 @@
+# Terraform
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+crash.log
+*.tfvars
+
+# Lambda build artifact (rebuild from lambda/lambda_function.py before each apply)
+terraform/lambda.zip
+
+# CI/scan artifacts
+terrascan_report.json
+response.json
+
+# OS/editor
+.DS_Store
+.vscode/
